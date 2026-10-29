@@ -1,0 +1,51 @@
+# ROS 2 build artifacts
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Machine learning
+runs/
+wandb/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Datasets
+datasets/raw/
+datasets/processed/
+
+# Temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/.ropeproject/
+
+# Colcon artifacts anywhere in the repository
+**/build/
+**/install/
+**/log/
+
+# VS Code generated C++ files
+.vscode/browse.vc.db*
+.vscode/c_cpp_properties.json
+.vscode/ipch/
+
+# Python local configuration
+.vscode/.python-version

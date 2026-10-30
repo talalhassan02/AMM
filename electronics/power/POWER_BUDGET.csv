@@ -1,0 +1,5 @@
+rail,load,nominal_voltage_v,estimated_current_a,measured_peak_current_a,source,notes
+12V,motors,TBD,TBD,TBD,TBD,Measure stall and startup currents
+6V,servo_arm,TBD,TBD,TBD,TBD,Servo supply independent of SBC
+5V,raspberry_pi_5,TBD,TBD,TBD,TBD,Use appropriate regulator and cable
+5V,sensors_and_control,TBD,TBD,TBD,TBD,Account for voltage and isolation

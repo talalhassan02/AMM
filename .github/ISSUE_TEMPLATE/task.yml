@@ -1,0 +1,27 @@
+name: AMM task
+description: Track a scoped engineering task
+title: "[Area] Short task title"
+labels: ["task"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What should work when complete?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Describe reproducible checks and measurable outcomes.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies, interfaces and risks
+  - type: textarea
+    id: testplan
+    attributes:
+      label: Verification plan

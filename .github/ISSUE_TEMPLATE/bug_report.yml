@@ -1,0 +1,25 @@
+name: Bug report
+description: Report reproducible software or simulation faults
+title: "[Bug] Brief description"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment, commit and relevant logs

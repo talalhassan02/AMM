@@ -1,0 +1,10 @@
+category,item,model,qty,status,owner,unit_cost_egp,source,notes
+compute,Main SBC,Raspberry Pi 5 8GB,1,confirmed,TBD,,,Main onboard compute
+controller,Microcontroller,ESP32-S3 DevKitC-1,1,selected,TBD,,,Firmware/encoders
+perception,2D LiDAR,OKDO LD06,1,selected,TBD,,,Verify mount and visibility
+perception,RGB Camera,Raspberry Pi Camera Module 3 standard,1,selected,TBD,,,Single camera baseline
+motion,DC gearmotor,JGB37-520 12V 110rpm with encoder,4,planned,TBD,,,Verify torque and current
+motion,Motor driver,Cytron MDD10A,1,planned,TBD,,,Two channels; confirm left/right grouping and current
+manipulation,Servo arm,6-DOF hobby kit,1,planned,TBD,,,Target payload <=100g
+manipulation,Servo PWM board,PCA9685,1,under_consideration,TBD,,,Requires separate servo power
+power,Battery and regulation,TBD,TBD,not_finalized,TBD,,,Critical future design

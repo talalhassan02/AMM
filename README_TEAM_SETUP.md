@@ -1,6 +1,6 @@
 # AMM — team workspace guide
 
-**Repository:** https://github.com/talalsaif/AMM
+**Repository:** https://github.com/talalhassan02/AMM
 
 This file explains the folder roles without replacing the existing top-level README.
 
@@ -12,7 +12,7 @@ Nine ROS 2 packages scaffolded and built in Jazzy; building package skeletons is
 
 ## First setup
 ```bash
-git clone https://github.com/talalsaif/AMM.git
+git clone https://github.com/talalhassan02/AMM.git
 cd AMM
 source /opt/ros/jazzy/setup.bash
 cd ros2_ws

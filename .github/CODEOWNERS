@@ -1,4 +1,23 @@
-# Replace with GitHub handles only after invitations are accepted.
-# Examples:
-# /ros2_ws/src/amm_navigation/ @navigation-user
-# /ros2_ws/src/amm_perception/ @vision-user @ml-user
+# Review ownership per path. The last matching rule wins.
+# Only handles with repository write access are honoured; rules naming someone
+# without access are ignored by GitHub until they accept the invitation.
+
+# Embedded and wheel control
+/firmware/                          @yousefmagdi204-svg
+/ros2_ws/src/amm_control/           @yousefmagdi204-svg
+
+# SLAM, Nav2, simulation, arm and manipulation
+/simulation/                        @talalhassan02
+/navigation/                        @talalhassan02
+/manipulation/                      @talalhassan02
+/ros2_ws/src/amm_bringup/           @talalhassan02
+/ros2_ws/src/amm_description/       @talalhassan02
+/ros2_ws/src/amm_interfaces/        @talalhassan02
+/ros2_ws/src/amm_mission/           @talalhassan02
+/ros2_ws/src/amm_navigation/        @talalhassan02
+/ros2_ws/src/amm_simulation/        @talalhassan02
+/ros2_ws/src/amm_manipulation/      @talalhassan02
+
+# Computer vision and AI/ML, jointly owned
+/perception/                        @Abdelrahmen-1 @reemmostafa21
+/ros2_ws/src/amm_perception/        @Abdelrahmen-1 @reemmostafa21

@@ -76,4 +76,4 @@ Work on a branch, open a pull request against `main`, link the issue it closes, 
 
 ## License
 
-Not chosen yet. Add a license file before making this repository public.
+Apache License 2.0. See [LICENSE](LICENSE) for the full text.
